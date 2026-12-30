@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Tons de referência: confirmar com os arquivos originais da marca. */
+@theme {
+  --color-vinho: #681d25;
+  --color-creme: #f4e9d8;
+  --color-preto: #201a18;
+  --color-vermelho: #a63a3d;
+  --font-titulo: "Graduate", serif;
+  --font-texto: "Barlow", sans-serif;
+}
+
+body { background: var(--color-creme); color: var(--color-preto); font-family: var(--font-texto); }
+:focus-visible { outline: 3px solid var(--color-vermelho); outline-offset: 2px; }
+.wrap { max-width: 68rem; margin-inline: auto; padding: 3rem 1rem; }
+.titulo { font-family: var(--font-titulo); color: var(--color-vinho); font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.15; margin-bottom: 1.5rem; text-align: center; border-bottom: 4px double; padding-bottom: .75rem; }
+.grade { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.link { display: inline-flex; min-height: 44px; align-items: center; padding-inline: .5rem; text-decoration: underline; text-underline-offset: 4px; }
